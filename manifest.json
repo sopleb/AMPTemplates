@@ -1,9 +1,12 @@
 {
-	"id": "ec280171-c67b-4cf8-923f-dc27fea91ee1",
-	"authors": ["CubeCoders Limited", "AMP Community"],
-	"origin": "https://github.com/CubeCoders/AMPTemplates.git",
-	"url": "https://github.com/CubeCoders/AMPTemplates",
+	"id": "42a91494-55f4-4ed4-b6af-7bd46c7a9a8b",
+	"authors": [
+		"CubeCoders Limited",
+		"AMP Community"
+	],
+	"origin": "https://github.com/sopleb/AMPTemplates.git",
+	"url": "https://github.com/sopleb/AMPTemplates",
 	"imagefile": "",
-	"prefix": "",
+	"prefix": "sopleb",
 	"repotype": "AppTemplates"
 }
